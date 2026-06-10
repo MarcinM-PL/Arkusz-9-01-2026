@@ -1,0 +1,58 @@
+#one{
+    display: block;
+}
+#two,#three{
+    display: none;
+}
+*{
+    font-family: 'Trebuchet MS', 'sans-serif' ;
+}
+body{
+    background-color: blanchedalmond;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+aside{
+    width: 20%;
+}
+aside img{
+    width: 100%;
+}
+nav{
+    text-align: left;
+    margin-left: 10%;
+}
+#one,#two,#three{
+    background-color: salmon;
+    margin-left: 10%;
+    padding: 10px;
+    height: 250px;
+}
+button{
+    width: 26%;
+    color: white;
+    border: none;
+    font-size: 200%;
+}
+#jeden{
+    background-color: salmon;
+}
+#dwa,#trzy{
+    background-color: crimson;
+}
+.wzory{
+    width: 70px;
+    margin: 5px;
+    border-radius: 100%;
+}
+main{
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+}
+#con{
+    display: flex;
+    flex-direction: row;
+}
+
